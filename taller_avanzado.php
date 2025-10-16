@@ -63,7 +63,7 @@ function filtrarUsuarios($usuarios, $criterio) {
     $encontrados = [];
     if (is_bool($criterio)) {
         foreach ($usuarios as $user) {
-            if ($user['activo'] === $criterio) {
+            if ($user['activo'] == $criterio) {
                 array_push($encontrados, $user);
             }
         }
